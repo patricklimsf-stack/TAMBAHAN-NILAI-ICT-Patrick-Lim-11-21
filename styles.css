@@ -1,0 +1,60 @@
+body {
+    background: linear-gradient(0deg, #cecdcd 0%, #ffffff 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.SIRPLZ {
+    position: relative;
+    width: 600px;
+    height: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.LOGO1 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.LOGO1 img {
+    width: 350px;
+    height: auto;
+}
+
+.circle {
+    position: absolute;
+    width: 145px;
+    height: 145px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    transition: 0.3s;
+    font-size: 14;
+    cursor: pointer;
+    box-shadow: 0 6px 18px rgba(112, 112, 112, 0.6);
+}
+
+.circle:hover {
+    background: #2c9e4f;
+    color: white;
+}
+
+.skibidi4 { transform: rotate(357deg)  translate(270px) rotate(-357deg); }
+.skibidi5 { transform: rotate(33deg)  translate(270px) rotate(-33deg); }
+.skibidi6 { transform: rotate(69deg)  translate(270px) rotate(-69deg); }
+.skibidi7 { transform: rotate(105deg) translate(270px) rotate(-105deg); }
+.skibidi8 { transform: rotate(141deg) translate(270px) rotate(-141deg); }
+.skibidi9 { transform: rotate(177deg) translate(270px) rotate(-177deg); }
+.skibidi10 { transform: rotate(213deg) translate(270px) rotate(-213deg); }
+.skibidi1 { transform: rotate(249deg) translate(270px) rotate(-249deg); }
+.skibidi2 { transform: rotate(285deg) translate(270px) rotate(-285deg); }
+.skibidi3{ transform: rotate(321deg) translate(270px) rotate(-321deg); }
